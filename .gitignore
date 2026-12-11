@@ -1,55 +1,36 @@
-# Prerequisites
-*.d
-
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
-
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
+# ==================================
+# Скомпилированные файлы и бинарники
+# ==================================
 *.exe
 *.out
-*.app
-*.i*86
-*.x86_64
-*.hex
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.lib
 
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
+# ==================================
+# Qt Creator
+# ==================================
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+build-*/
+*.pro.user
+*.pro.user.*
+Makefile
+.qmake.stash
+*.qmlc
 
-# debug information files
-*.dwo
+# ==================================
+# VS Code и CLion (если вдруг откроешь там)
+# ==================================
+.vscode/
+.idea/
+cmake-build-*/
+
+# ==================================
+# Системный мусор Windows / macOS
+# ==================================
+Thumbs.db
+desktop.ini
+.DS_Store
